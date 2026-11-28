@@ -1,0 +1,67 @@
+:root {
+  /* Brand Palette */
+  --yjk-primary: #0f2e59;
+  --yjk-primary-hover: #0a2140;
+  --yjk-primary-light: #e8eef6;
+  --yjk-secondary: #0d9488;
+  --yjk-secondary-hover: #0f766e;
+  --yjk-secondary-light: #f0fdfa;
+  --yjk-accent: #2563eb;
+  --yjk-accent-light: #eff6ff;
+
+  /* Neutral Tones */
+  --yjk-bg-main: #f4f6f9;
+  --yjk-bg-white: #ffffff;
+  --yjk-bg-subtle: #f8fafc;
+  --yjk-border: #e2e8f0;
+  --yjk-border-focus: #93c5fd;
+
+  /* Typography Colors */
+  --yjk-text-primary: #1e293b;
+  --yjk-text-secondary: #64748b;
+  --yjk-text-muted: #94a3b8;
+  --yjk-text-inverse: #ffffff;
+
+  /* Status Colors */
+  --yjk-status-active-bg: #ecfdf5;
+  --yjk-status-active-text: #059669;
+  --yjk-status-active-border: #a7f3d0;
+
+  --yjk-status-pending-bg: #fffbeb;
+  --yjk-status-pending-text: #d97706;
+  --yjk-status-pending-border: #fde68a;
+
+  --yjk-status-shortlisted-bg: #f0fdfa;
+  --yjk-status-shortlisted-text: #0d9488;
+  --yjk-status-shortlisted-border: #99f6e4;
+
+  --yjk-status-interview-bg: #eff6ff;
+  --yjk-status-interview-text: #2563eb;
+  --yjk-status-interview-border: #bfdbfe;
+
+  --yjk-status-offered-bg: #f5f3ff;
+  --yjk-status-offered-text: #7c3aed;
+  --yjk-status-offered-border: #ddd6fe;
+
+  --yjk-status-rejected-bg: #fef2f2;
+  --yjk-status-rejected-text: #dc2626;
+  --yjk-status-rejected-border: #fecaca;
+
+  --yjk-status-closed-bg: #f1f5f9;
+  --yjk-status-closed-text: #64748b;
+  --yjk-status-closed-border: #cbd5e1;
+
+  /* Shadows & Radius */
+  --yjk-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --yjk-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --yjk-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --yjk-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+  --yjk-radius-sm: 6px;
+  --yjk-radius-md: 8px;
+  --yjk-radius-lg: 12px;
+  --yjk-radius-xl: 16px;
+
+  /* Font Families */
+  --yjk-font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --yjk-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}

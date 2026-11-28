@@ -1,0 +1,146 @@
+export const INITIAL_RECRUITERS = [
+  {
+    id: 'rec-1',
+    fullName: 'Suresh Kumar',
+    email: 'recruiter@yjkportal.com', // Primary demo recruiter account
+    companyId: 'comp-1',
+    companyName: 'TechNovus Solutions',
+    designation: 'Head of Global Talent Acquisition',
+    phone: '+91 98401 23456',
+    activeJobsCount: 4,
+    avatar: 'SK',
+    avatarBg: '#0f2e59'
+  },
+  {
+    id: 'rec-2',
+    fullName: 'Nalini Swaminathan',
+    email: 'nalini.s@finvantage.example.com',
+    companyId: 'comp-2',
+    companyName: 'FinVantage Global',
+    designation: 'Senior Recruitment Partner - Fintech',
+    phone: '+91 98200 87654',
+    activeJobsCount: 3,
+    avatar: 'NS',
+    avatarBg: '#0d9488'
+  },
+  {
+    id: 'rec-3',
+    fullName: 'Deepak Chawla',
+    email: 'deepak.c@quantumscale.example.com',
+    companyId: 'comp-3',
+    companyName: 'QuantumScale Labs',
+    designation: 'Engineering Talent Lead',
+    phone: '+91 98490 34567',
+    activeJobsCount: 3,
+    avatar: 'DC',
+    avatarBg: '#4f46e5'
+  },
+  {
+    id: 'rec-4',
+    fullName: 'Radhika Kulkarni',
+    email: 'radhika.k@aurahealth.example.com',
+    companyId: 'comp-4',
+    companyName: 'AuraHealth Tech',
+    designation: 'Talent Acquisition Specialist',
+    phone: '+91 98220 54321',
+    activeJobsCount: 2,
+    avatar: 'RK',
+    avatarBg: '#e11d48'
+  },
+  {
+    id: 'rec-5',
+    fullName: 'Manish Tyagi',
+    email: 'manish.t@zepkart.example.com',
+    companyId: 'comp-5',
+    companyName: 'ZepKart Logistics',
+    designation: 'HR Director - Operations & Logistics',
+    phone: '+91 98110 65432',
+    activeJobsCount: 3,
+    avatar: 'MT',
+    avatarBg: '#d97706'
+  },
+  {
+    id: 'rec-6',
+    fullName: 'Ananya Roy',
+    email: 'ananya.r@apexstudio.example.com',
+    companyId: 'comp-6',
+    companyName: 'ApexStudio Interactive',
+    designation: 'People & Culture Manager',
+    phone: '+91 98860 98712',
+    activeJobsCount: 2,
+    avatar: 'AR',
+    avatarBg: '#7c3aed'
+  },
+  {
+    id: 'rec-7',
+    fullName: 'Venkatesh Murthy',
+    email: 'venkatesh.m@voltdrive.example.com',
+    companyId: 'comp-7',
+    companyName: 'VoltDrive Dynamics',
+    designation: 'Technical Talent Acquisition Lead',
+    phone: '+91 94440 23411',
+    activeJobsCount: 2,
+    avatar: 'VM',
+    avatarBg: '#059669'
+  },
+  {
+    id: 'rec-8',
+    fullName: 'Tarun Bansal',
+    email: 'tarun.b@edusphere.example.com',
+    companyId: 'comp-8',
+    companyName: 'EduSphere Learning',
+    designation: 'Senior Tech Hiring Manager',
+    phone: '+91 98450 78912',
+    activeJobsCount: 3,
+    avatar: 'TB',
+    avatarBg: '#2563eb'
+  },
+  {
+    id: 'rec-9',
+    fullName: 'Bhavna Sen',
+    email: 'bhavna.s@cybershield.example.com',
+    companyId: 'comp-9',
+    companyName: 'CyberShield Systems',
+    designation: 'Cybersecurity Recruiting Lead',
+    phone: '+91 98480 12890',
+    activeJobsCount: 2,
+    avatar: 'BS',
+    avatarBg: '#09090b'
+  },
+  {
+    id: 'rec-10',
+    fullName: 'Ashok Jindal',
+    email: 'ashok.j@marketmatrix.example.com',
+    companyId: 'comp-10',
+    companyName: 'MarketMatrix Insights',
+    designation: 'Recruitment Manager',
+    phone: '+91 98230 67812',
+    activeJobsCount: 2,
+    avatar: 'AJ',
+    avatarBg: '#db2777'
+  },
+  {
+    id: 'rec-11',
+    fullName: 'Kiran Rao',
+    email: 'kiran.r@zenithretail.example.com',
+    companyId: 'comp-11',
+    companyName: 'Zenith Retail Brands',
+    designation: 'Corporate HR Manager',
+    phone: '+91 98200 45123',
+    activeJobsCount: 2,
+    avatar: 'KR',
+    avatarBg: '#b45309'
+  },
+  {
+    id: 'rec-12',
+    fullName: 'Geetha Raman',
+    email: 'geetha.r@innobyte.example.com',
+    companyId: 'comp-12',
+    companyName: 'InnoByte Technologies',
+    designation: 'Talent Acquisition Executive',
+    phone: '+91 94450 33211',
+    activeJobsCount: 1,
+    avatar: 'GR',
+    avatarBg: '#0284c7'
+  }
+];

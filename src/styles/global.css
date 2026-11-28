@@ -1,0 +1,280 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+@import './variables.css';
+
+/* Base Reset & Typography */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--yjk-bg-main);
+  color: var(--yjk-text-primary);
+  font-family: var(--yjk-font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .yjk-heading {
+  font-family: var(--yjk-font-main);
+  font-weight: 700;
+  color: var(--yjk-text-primary);
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--yjk-primary);
+  text-decoration: none;
+  transition: color 0.15s ease-in-out;
+}
+
+a:hover {
+  color: var(--yjk-secondary);
+}
+
+/* Primary and Secondary Theme Overrides */
+.btn-yjk-primary {
+  background-color: var(--yjk-primary);
+  border-color: var(--yjk-primary);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.55rem 1.25rem;
+  border-radius: var(--yjk-radius-md);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.btn-yjk-primary:hover, .btn-yjk-primary:focus {
+  background-color: var(--yjk-primary-hover);
+  border-color: var(--yjk-primary-hover);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(15, 46, 89, 0.25);
+}
+
+.btn-yjk-secondary {
+  background-color: var(--yjk-secondary);
+  border-color: var(--yjk-secondary);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.55rem 1.25rem;
+  border-radius: var(--yjk-radius-md);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.btn-yjk-secondary:hover, .btn-yjk-secondary:focus {
+  background-color: var(--yjk-secondary-hover);
+  border-color: var(--yjk-secondary-hover);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+}
+
+.btn-yjk-outline-primary {
+  background-color: transparent;
+  border: 1.5px solid var(--yjk-primary);
+  color: var(--yjk-primary);
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--yjk-radius-md);
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.btn-yjk-outline-primary:hover, .btn-yjk-outline-primary:focus {
+  background-color: var(--yjk-primary-light);
+  color: var(--yjk-primary);
+  border-color: var(--yjk-primary);
+}
+
+.btn-yjk-outline-secondary {
+  background-color: transparent;
+  border: 1.5px solid var(--yjk-border);
+  color: var(--yjk-text-secondary);
+  font-weight: 600;
+  padding: 0.5rem 1.15rem;
+  border-radius: var(--yjk-radius-md);
+  transition: all 0.2s ease;
+}
+
+.btn-yjk-outline-secondary:hover {
+  background-color: #f1f5f9;
+  color: var(--yjk-text-primary);
+  border-color: #cbd5e1;
+}
+
+/* Card Styling */
+.yjk-card {
+  background-color: var(--yjk-bg-white);
+  border: 1px solid var(--yjk-border);
+  border-radius: var(--yjk-radius-lg);
+  box-shadow: var(--yjk-shadow-sm);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.yjk-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--yjk-shadow-md);
+  border-color: #cbd5e1;
+}
+
+/* Status Badges */
+.yjk-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.65rem;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  text-transform: capitalize;
+  letter-spacing: 0.01em;
+}
+
+.yjk-badge-active {
+  background-color: var(--yjk-status-active-bg);
+  color: var(--yjk-status-active-text);
+  border: 1px solid var(--yjk-status-active-border);
+}
+
+.yjk-badge-pending {
+  background-color: var(--yjk-status-pending-bg);
+  color: var(--yjk-status-pending-text);
+  border: 1px solid var(--yjk-status-pending-border);
+}
+
+.yjk-badge-shortlisted {
+  background-color: var(--yjk-status-shortlisted-bg);
+  color: var(--yjk-status-shortlisted-text);
+  border: 1px solid var(--yjk-status-shortlisted-border);
+}
+
+.yjk-badge-interview, .yjk-badge-interview-scheduled {
+  background-color: var(--yjk-status-interview-bg);
+  color: var(--yjk-status-interview-text);
+  border: 1px solid var(--yjk-status-interview-border);
+}
+
+.yjk-badge-offered {
+  background-color: var(--yjk-status-offered-bg);
+  color: var(--yjk-status-offered-text);
+  border: 1px solid var(--yjk-status-offered-border);
+}
+
+.yjk-badge-rejected {
+  background-color: var(--yjk-status-rejected-bg);
+  color: var(--yjk-status-rejected-text);
+  border: 1px solid var(--yjk-status-rejected-border);
+}
+
+.yjk-badge-closed, .yjk-badge-withdrawn {
+  background-color: var(--yjk-status-closed-bg);
+  color: var(--yjk-status-closed-text);
+  border: 1px solid var(--yjk-status-closed-border);
+}
+
+/* Form Controls */
+.form-control, .form-select {
+  border: 1.5px solid var(--yjk-border);
+  border-radius: var(--yjk-radius-md);
+  padding: 0.55rem 0.85rem;
+  font-size: 0.925rem;
+  color: var(--yjk-text-primary);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--yjk-primary);
+  box-shadow: 0 0 0 3px rgba(15, 46, 89, 0.12);
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #334155;
+  margin-bottom: 0.35rem;
+}
+
+/* Responsive Table */
+.yjk-table-container {
+  background: #ffffff;
+  border: 1px solid var(--yjk-border);
+  border-radius: var(--yjk-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--yjk-shadow-xs);
+}
+
+.table.yjk-table {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+.table.yjk-table thead th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--yjk-border);
+}
+
+.table.yjk-table tbody td {
+  padding: 0.95rem 1rem;
+  vertical-align: middle;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.table.yjk-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Layout Utilities */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.text-teal {
+  color: var(--yjk-secondary) !important;
+}
+
+.bg-teal-subtle {
+  background-color: var(--yjk-secondary-light) !important;
+}
+
+.bg-primary-subtle-custom {
+  background-color: var(--yjk-primary-light) !important;
+}
+
+.border-primary-subtle-custom {
+  border-color: #bfdbfe !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
