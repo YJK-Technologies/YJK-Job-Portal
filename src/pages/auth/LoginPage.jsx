@@ -36,30 +36,67 @@ export const LoginPage = () => {
     else if (selectedRole === 'admin') navigate('/admin/dashboard');
   };
 
+  // const handleSubmit = async (e) => {
+  //   e.preventDefault();
+  //   const newErrors = {};
+
+  //   const emailErr = validateEmail(email);
+  //   if (emailErr) newErrors.email = emailErr;
+
+  //   const passErr = validatePassword(password);
+  //   if (passErr) newErrors.password = passErr;
+
+  //   if (Object.keys(newErrors).length > 0) {
+  //     setErrors(newErrors);
+  //     return;
+  //   }
+
+  //   setLoading(true);
+  //   const res = await login(email, password, role);
+  //   setLoading(false);
+
+  //   if (res.success) {
+  //     showToast(`Welcome back, ${res.user.fullName}!`, 'success', 'Signed In');
+  //     if (res.user.role === 'seeker') navigate('/seeker/dashboard');
+  //     else if (res.user.role === 'recruiter') navigate('/recruiter/dashboard');
+  //     else if (res.user.role === 'admin') navigate('/admin/dashboard');
+  //   }
+  // };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
-    const newErrors = {};
+    setErrors({});
 
-    const emailErr = validateEmail(email);
-    if (emailErr) newErrors.email = emailErr;
-
-    const passErr = validatePassword(password);
-    if (passErr) newErrors.password = passErr;
-
-    if (Object.keys(newErrors).length > 0) {
-      setErrors(newErrors);
+    if (!email.trim() || !password.trim()) {
+      setErrors({
+        email: !email.trim() ? 'Email or username is required' : '',
+        password: !password.trim() ? 'Password is required' : '',
+      });
       return;
     }
 
     setLoading(true);
-    const res = await login(email, password, role);
-    setLoading(false);
+    try {
+      const loggedInUser = await login(email, password);
+      showToast(
+        `Welcome back, ${loggedInUser.fullName || loggedInUser.name}!`,
+        'success',
+        'Signed In'
+      );
 
-    if (res.success) {
-      showToast(`Welcome back, ${res.user.fullName}!`, 'success', 'Signed In');
-      if (res.user.role === 'seeker') navigate('/seeker/dashboard');
-      else if (res.user.role === 'recruiter') navigate('/recruiter/dashboard');
-      else if (res.user.role === 'admin') navigate('/admin/dashboard');
+      if (loggedInUser.role === 'admin') {
+        navigate('/admin/dashboard');
+      } else if (loggedInUser.role === 'recruiter') {
+        navigate('/recruiter/dashboard');
+      } else {
+        navigate('/seeker/dashboard');
+      }
+    } catch (err) {
+      const msg = err.message || 'Invalid email/username or password.';
+      setErrors({ password: msg });
+      showToast(msg, 'error', 'Login Failed');
+    } finally {
+      setLoading(false);
     }
   };
 

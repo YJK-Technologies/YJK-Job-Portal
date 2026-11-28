@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { INITIAL_CANDIDATES } from '../data/candidatesData.js';
 import { INITIAL_RECRUITERS } from '../data/recruitersData.js';
+import authService from '../services/authService';
 
 const AuthContext = createContext(null);
 
@@ -71,27 +72,34 @@ export const AuthProvider = ({ children }) => {
     return demoUser;
   };
 
-  const login = async (email, password, role) => {
-    setLoading(true);
-    // Simulate network latency
-    await new Promise((r) => setTimeout(r, 400));
-    setLoading(false);
+  // const login = async (email, password, role) => {
+  //   setLoading(true);
+  //   // Simulate network latency
+  //   await new Promise((r) => setTimeout(r, 400));
+  //   setLoading(false);
 
-    // In demo mode, if matching standard demo credentials or any valid entry
-    if (role === 'admin' || email.includes('admin')) {
-      const adminUser = { ...DEMO_ACCOUNTS.admin, email: email || DEMO_ACCOUNTS.admin.email };
-      setUser(adminUser);
-      return { success: true, user: adminUser };
-    } else if (role === 'recruiter' || email.includes('recruiter')) {
-      const recUser = { ...DEMO_ACCOUNTS.recruiter, email: email || DEMO_ACCOUNTS.recruiter.email };
-      setUser(recUser);
-      return { success: true, user: recUser };
-    } else {
-      const seekerUser = { ...DEMO_ACCOUNTS.seeker, email: email || DEMO_ACCOUNTS.seeker.email };
-      setUser(seekerUser);
-      return { success: true, user: seekerUser };
-    }
-  };
+  //   // In demo mode, if matching standard demo credentials or any valid entry
+  //   if (role === 'admin' || email.includes('admin')) {
+  //     const adminUser = { ...DEMO_ACCOUNTS.admin, email: email || DEMO_ACCOUNTS.admin.email };
+  //     setUser(adminUser);
+  //     return { success: true, user: adminUser };
+  //   } else if (role === 'recruiter' || email.includes('recruiter')) {
+  //     const recUser = { ...DEMO_ACCOUNTS.recruiter, email: email || DEMO_ACCOUNTS.recruiter.email };
+  //     setUser(recUser);
+  //     return { success: true, user: recUser };
+  //   } else {
+  //     const seekerUser = { ...DEMO_ACCOUNTS.seeker, email: email || DEMO_ACCOUNTS.seeker.email };
+  //     setUser(seekerUser);
+  //     return { success: true, user: seekerUser };
+  //   }
+  // };
+
+  const login = async (email, password) => {
+  const data = await authService.login(email, password);
+  setUser(data.user);
+  localStorage.setItem('yjk_user', JSON.stringify(data.user));
+  return data.user;
+};
 
   const register = async (userData, role = 'seeker') => {
     setLoading(true);
@@ -115,9 +123,22 @@ export const AuthProvider = ({ children }) => {
     return { success: true, user: newUser };
   };
 
-  const logout = () => {
+  // const logout = () => {
+  //   setUser(null);
+  // };
+
+  const logout = async () => {
+  try {
+    if (user?.user_code) {
+      await authService.logout(user.user_code);
+    }
+  } catch (err) {
+    console.error('Logout API error:', err);
+  } finally {
     setUser(null);
-  };
+    localStorage.removeItem('yjk_user');
+  }
+};
 
   const updateProfile = (updatedFields) => {
     setUser((prev) => {
