@@ -227,13 +227,12 @@ export const Navbar = () => {
                     Login
                   </Link>
 
-                  <div className="dropdown">
+                  <div className="dropdown position-relative">
                     <button
                       className="btn btn-yjk-primary btn-sm dropdown-toggle"
                       type="button"
                       id="registerDropdown"
-                      data-bs-toggle="dropdown"
-                      aria-expanded="false"
+                      aria-expanded={showProfileMenu}
                       onClick={() => setShowProfileMenu(!showProfileMenu)}
                     >
                       Register
