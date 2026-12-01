@@ -56,18 +56,31 @@ export const RegisterRecruiterPage = () => {
     }
 
     setLoading(true);
-    const res = await register({
-      fullName: formData.fullName,
-      email: formData.workEmail,
-      companyName: formData.companyName,
-      designation: formData.designation,
-      phone: formData.phone
-    }, 'recruiter');
-    setLoading(false);
+    try {
+      const res = await register(
+        {
+          fullName: formData.fullName,
+          email: formData.workEmail,
+          companyName: formData.companyName,
+          designation: formData.designation,
+          phone: formData.phone,
+          password: formData.password,
+        },
+        'recruiter'
+      );
 
-    if (res.success) {
-      showToast(`Welcome ${formData.fullName}! Your employer account at ${formData.companyName} is ready.`, 'success', 'Employer Registered');
-      navigate('/recruiter/dashboard');
+      if (res && res.success) {
+        showToast(
+          `Employer account created for ${formData.fullName}! Please sign in to continue.`,
+          'success',
+          'Employer Registered'
+        );
+        navigate('/login');
+      }
+    } catch (err) {
+      showToast(err.message || 'Employer registration failed.', 'danger', 'Error');
+    } finally {
+      setLoading(false);
     }
   };
 
