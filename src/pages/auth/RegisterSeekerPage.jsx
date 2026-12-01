@@ -52,18 +52,31 @@ export const RegisterSeekerPage = () => {
     }
 
     setLoading(true);
-    const res = await register({
-      fullName: formData.fullName,
-      email: formData.email,
-      phone: formData.phone,
-      location: formData.currentLocation,
-      headline: formData.professionalHeadline || 'Software Engineer'
-    }, 'seeker');
-    setLoading(false);
+    try {
+      const res = await register(
+        {
+          fullName: formData.fullName,
+          email: formData.email,
+          phone: formData.phone,
+          password: formData.password,
+          location: formData.currentLocation,
+          headline: formData.professionalHeadline || 'Software Engineer',
+        },
+        'seeker'
+      );
 
-    if (res.success) {
-      showToast(`Welcome to YJK Job Portal, ${formData.fullName}! Your profile has been created.`, 'success', 'Account Created');
-      navigate('/seeker/dashboard');
+      if (res && res.success) {
+        showToast(
+          `Account created for ${formData.fullName}! Please sign in to continue.`,
+          'success',
+          'Registration Successful'
+        );
+        navigate('/login');
+      }
+    } catch (err) {
+      showToast(err.message || 'Registration failed.', 'danger', 'Error');
+    } finally {
+      setLoading(false);
     }
   };
 
