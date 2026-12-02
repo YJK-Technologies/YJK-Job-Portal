@@ -32,12 +32,17 @@ function generateToken(user) {
 
 // POST /api/auth/register
 exports.register = async (req, res) => {
-  const {
+const {
     fullName,
     email,
     phone,
     password,
     role = 'seeker',
+    companyName = '',
+    designation = '',
+    location = '',
+    experience = '',
+    headline = '',
     company_code = DEFAULT_COMPANY,
     location_code = DEFAULT_LOCATION,
   } = req.body;
@@ -106,6 +111,11 @@ exports.register = async (req, res) => {
       .input('gender', sql.VarChar, '')
       .input('user_images', sql.VarBinary(sql.MAX), null)
       .input('super_admin', sql.VarChar, 'N')
+      .input('company_name', sql.NVarChar, companyName || '')
+      .input('designation', sql.NVarChar, designation || '')
+      .input('current_location', sql.NVarChar, location || '')
+      .input('experience_level', sql.NVarChar, experience || '')
+      .input('professional_headline', sql.NVarChar, headline || '')
       .input('company_code', sql.VarChar, company_code)
       .input('location_code', sql.VarChar, location_code)
       .input('created_by', sql.VarChar, 'SELF')
@@ -166,6 +176,11 @@ async function updateLoginAttempt(pool, mode, userCode) {
     .input('gender', sql.VarChar, '')
     .input('user_images', sql.VarBinary(sql.MAX), null)
     .input('super_admin', sql.VarChar, '')
+    .input('company_name', sql.NVarChar, '')
+    .input('designation', sql.NVarChar, '')
+    .input('current_location', sql.NVarChar, '')
+    .input('experience_level', sql.NVarChar, '')
+    .input('professional_headline', sql.NVarChar, '')
     .input('company_code', sql.VarChar, '')
     .input('location_code', sql.VarChar, '')
     .input('created_by', sql.VarChar, '')
@@ -270,6 +285,11 @@ exports.login = async (req, res) => {
       user_type: dbUser.user_type,
       role_id: dbUser.role_id,
       company_code: dbUser.company_code,
+      companyName: dbUser.company_name || '',
+      designation: dbUser.designation || '',
+      location: dbUser.current_location || '',
+      experience: dbUser.experience_level || '',
+      headline: dbUser.professional_headline || '',
       super_admin: dbUser.super_admin,
       avatar: dbUser.avatar_file_url || null,
     };
