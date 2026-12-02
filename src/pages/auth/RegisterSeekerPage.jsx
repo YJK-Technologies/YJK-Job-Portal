@@ -60,6 +60,7 @@ export const RegisterSeekerPage = () => {
           phone: formData.phone,
           password: formData.password,
           location: formData.currentLocation,
+          experience: formData.experience,
           headline: formData.professionalHeadline || 'Software Engineer',
         },
         'seeker'

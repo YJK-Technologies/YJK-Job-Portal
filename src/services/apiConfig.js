@@ -1,8 +1,5 @@
 export const config = {
-  // Production / Deployment URL (uncomment when deploying)
   apiBaseUrl: "https://erpdev.yjktechnologies.com:5509/api",
-
-  // Local Development URL (comment out when deploying)
   // apiBaseUrl: "http://localhost:5509/api",
 };
 
