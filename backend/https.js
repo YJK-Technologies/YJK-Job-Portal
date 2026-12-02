@@ -9,8 +9,8 @@ const https = require("https");
 const authRoutes = require("./routes/authRoutes");
 
 const app = express();
-const HTTPS_PORT = Number(process.env.HTTPS_PORT || process.env.PORT || 5000);
-const bodyLimit = process.env.JSON_BODY_LIMIT || "10mb";
+const HTTPS_PORT = Number(process.env.PORT || 5509);
+const bodyLimit = "10mb";
 
 // Security & Parsers
 app.use(cors({ origin: true, credentials: true }));
@@ -18,15 +18,11 @@ app.use(express.json({ limit: bodyLimit }));
 app.use(express.urlencoded({ extended: true, limit: bodyLimit }));
 
 // SSL Configuration
-const certDir = process.env.SSL_CERT_DIR;
-const keyFile = process.env.SSL_KEY_FILE;
-const crtFile = process.env.SSL_CRT_FILE;
-const caFile = process.env.SSL_CA_FILE;
-
+const certDir = "C:/Utils/STAR.yjktechnologies.com_cert_Nov2026";
 const sslOptions = {
-  key: fs.readFileSync(path.resolve(certDir, keyFile)),
-  cert: fs.readFileSync(path.resolve(certDir, crtFile)),
-  ...(caFile ? { ca: fs.readFileSync(path.resolve(certDir, caFile)) } : {}),
+  key: fs.readFileSync(path.resolve(certDir, "STAR.yjktechnologies.com_key.key")),
+  cert: fs.readFileSync(path.resolve(certDir, "STAR.yjktechnologies.com.crt")),
+  ca: fs.readFileSync(path.resolve(certDir, "STAR.yjktechnologies.com.ca-bundle")),
 };
 
 // Routes
