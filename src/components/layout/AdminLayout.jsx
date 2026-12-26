@@ -70,7 +70,7 @@ export const AdminLayout = () => {
         <aside className={`dashboard-sidebar ${mobileSidebarOpen ? 'show-mobile' : ''}`}>
           <div className="dashboard-sidebar-header">
             <Link to="/" className="yjk-brand text-decoration-none">
-              <span className="yjk-brand-logo-icon" style={{ background: '#091e3a' }}>AD</span>
+              <span className="yjk-brand-logo-icon" style={{ background: 'var(--yjk-primary-dark)' }}>AD</span>
               <span className="fs-6">Admin Center</span>
             </Link>
             <button
@@ -169,7 +169,7 @@ export const AdminLayout = () => {
               <div className="d-flex align-items-center gap-2">
                 <div
                   className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold"
-                  style={{ width: '34px', height: '34px', backgroundColor: '#0d9488', fontSize: '0.85rem' }}
+                  style={{ width: '34px', height: '34px', backgroundColor: 'var(--yjk-secondary)', fontSize: '0.85rem' }}
                 >
                   PN
                 </div>

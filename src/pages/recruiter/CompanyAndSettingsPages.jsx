@@ -33,7 +33,7 @@ export const CompanyProfilePage = () => {
         <div className="d-flex gap-4 align-items-start flex-wrap">
           <div
             className="rounded-3 text-white d-flex align-items-center justify-content-center fw-bold shadow-sm"
-            style={{ width: '72px', height: '72px', backgroundColor: company.logoBg || '#0f2e59', fontSize: '1.8rem' }}
+            style={{ width: '72px', height: '72px', backgroundColor: company.logoBg || 'var(--yjk-primary)', fontSize: '1.8rem' }}
           >
             {company.logo}
           </div>

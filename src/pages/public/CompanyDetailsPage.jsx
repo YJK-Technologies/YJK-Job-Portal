@@ -58,7 +58,7 @@ export const CompanyDetailsPage = () => {
             <div className="d-flex gap-3 align-items-start">
               <div
                 className="rounded-3 text-white d-flex align-items-center justify-content-center fw-bold flex-shrink-0 shadow-sm"
-                style={{ width: '68px', height: '68px', backgroundColor: company.logoBg || '#0f2e59', fontSize: '1.6rem' }}
+                style={{ width: '68px', height: '68px', backgroundColor: company.logoBg || 'var(--yjk-primary)', fontSize: '1.6rem' }}
               >
                 {company.logo}
               </div>

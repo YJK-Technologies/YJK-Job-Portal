@@ -106,7 +106,7 @@ export const CompaniesPage = () => {
                     <div className="d-flex justify-content-between align-items-start mb-3">
                       <div
                         className="rounded-3 text-white d-flex align-items-center justify-content-center fw-bold shadow-sm"
-                        style={{ width: '52px', height: '52px', backgroundColor: comp.logoBg || '#0f2e59', fontSize: '1.25rem' }}
+                        style={{ width: '52px', height: '52px', backgroundColor: comp.logoBg || 'var(--yjk-primary)', fontSize: '1.25rem' }}
                       >
                         {comp.logo}
                       </div>

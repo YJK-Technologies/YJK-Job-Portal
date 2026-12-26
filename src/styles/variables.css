@@ -1,28 +1,55 @@
 :root {
-  /* Brand Palette */
-  --yjk-primary: #0f2e59;
-  --yjk-primary-hover: #0a2140;
-  --yjk-primary-light: #e8eef6;
-  --yjk-secondary: #0d9488;
-  --yjk-secondary-hover: #0f766e;
-  --yjk-secondary-light: #f0fdfa;
-  --yjk-accent: #2563eb;
-  --yjk-accent-light: #eff6ff;
+  /* Brand Palette — Edit only these values to change the theme globally */
+  --yjk-primary: #15803d;
+  --yjk-primary-rgb: 21, 128, 61;
+  --yjk-primary-hover: #166534;
+  --yjk-primary-dark: #14532d;
+  --yjk-primary-gradient-end: #065f46;
+  --yjk-primary-light: #f0fdf4;
+  --yjk-primary-border-subtle: #bbf7d0;
+
+  --yjk-secondary: #ca8a04;
+  --yjk-secondary-rgb: 202, 138, 4;
+  --yjk-secondary-hover: #a16207;
+  --yjk-secondary-gradient-end: #854d0e;
+  --yjk-secondary-light: #fefce8;
+
+  --yjk-accent: #16a34a;
+  --yjk-accent-light: #dcfce7;
+  --yjk-danger: #ef4444;
 
   /* Neutral Tones */
   --yjk-bg-main: #f4f6f9;
   --yjk-bg-white: #ffffff;
   --yjk-bg-subtle: #f8fafc;
+  --yjk-bg-hover: #f1f5f9;
   --yjk-border: #e2e8f0;
-  --yjk-border-focus: #93c5fd;
+  --yjk-border-strong: #cbd5e1;
+  --yjk-border-focus: #86efac;
 
   /* Typography Colors */
   --yjk-text-primary: #1e293b;
+  --yjk-text-label: #334155;
+  --yjk-text-body-muted: #475569;
   --yjk-text-secondary: #64748b;
   --yjk-text-muted: #94a3b8;
   --yjk-text-inverse: #ffffff;
 
-  /* Status Colors */
+  /* Bootstrap 5.3 Global Theme Sync */
+  --bs-primary: var(--yjk-primary);
+  --bs-primary-rgb: var(--yjk-primary-rgb);
+  --bs-primary-text-emphasis: var(--yjk-primary-hover);
+  --bs-primary-bg-subtle: var(--yjk-primary-light);
+  --bs-primary-border-subtle: var(--yjk-primary-border-subtle);
+  --bs-link-color: var(--yjk-primary);
+  --bs-link-color-rgb: var(--yjk-primary-rgb);
+  --bs-link-hover-color: var(--yjk-secondary);
+  --bs-link-hover-color-rgb: var(--yjk-secondary-rgb);
+  --bs-body-bg: var(--yjk-bg-main);
+  --bs-body-color: var(--yjk-text-primary);
+  --bs-border-color: var(--yjk-border);
+
+  /* Status Colors (kept semantically distinct) */
   --yjk-status-active-bg: #ecfdf5;
   --yjk-status-active-text: #059669;
   --yjk-status-active-border: #a7f3d0;
