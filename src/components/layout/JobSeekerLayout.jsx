@@ -74,7 +74,7 @@ export const JobSeekerLayout = () => {
             <div className="d-flex align-items-center gap-2">
               <div
                 className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold flex-shrink-0"
-                style={{ width: '40px', height: '40px', backgroundColor: user?.avatarBg || '#0f2e59' }}
+                style={{ width: '40px', height: '40px', backgroundColor: user?.avatarBg || 'var(--yjk-primary)' }}
               >
                 {user?.avatar || 'RS'}
               </div>
@@ -183,7 +183,7 @@ export const JobSeekerLayout = () => {
               <Link to="/seeker/profile" className="d-flex align-items-center gap-2 text-decoration-none">
                 <div
                   className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold"
-                  style={{ width: '34px', height: '34px', backgroundColor: user?.avatarBg || '#0f2e59', fontSize: '0.85rem' }}
+                  style={{ width: '34px', height: '34px', backgroundColor: user?.avatarBg || 'var(--yjk-primary)', fontSize: '0.85rem' }}
                 >
                   {user?.avatar || 'RS'}
                 </div>

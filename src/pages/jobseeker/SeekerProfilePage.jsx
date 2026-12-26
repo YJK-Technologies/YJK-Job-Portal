@@ -17,7 +17,7 @@ export const SeekerProfilePage = () => {
           <div className="d-flex gap-4 align-items-start">
             <div
               className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold flex-shrink-0 shadow-sm"
-              style={{ width: '80px', height: '80px', backgroundColor: user?.avatarBg || '#0f2e59', fontSize: '2rem' }}
+              style={{ width: '80px', height: '80px', backgroundColor: user?.avatarBg || 'var(--yjk-primary)', fontSize: '2rem' }}
             >
               {user?.avatar || candidate.avatar}
             </div>

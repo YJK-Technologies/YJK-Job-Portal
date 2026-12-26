@@ -89,7 +89,7 @@ export const JobDetailsPage = () => {
                 style={{
                   width: '64px',
                   height: '64px',
-                  backgroundColor: job.companyLogoBg || '#0f2e59',
+                  backgroundColor: job.companyLogoBg || 'var(--yjk-primary)',
                   fontSize: '1.4rem'
                 }}
               >
@@ -314,7 +314,7 @@ export const JobDetailsPage = () => {
               <div className="d-flex align-items-center gap-3 mb-3">
                 <div
                   className="rounded-3 text-white d-flex align-items-center justify-content-center fw-bold"
-                  style={{ width: '48px', height: '48px', backgroundColor: company.logoBg || '#0f2e59' }}
+                  style={{ width: '48px', height: '48px', backgroundColor: company.logoBg || 'var(--yjk-primary)' }}
                 >
                   {company.logo || 'CO'}
                 </div>

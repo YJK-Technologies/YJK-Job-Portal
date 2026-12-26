@@ -12,7 +12,7 @@ const DEMO_ACCOUNTS = {
     email: 'seeker@yjkportal.com',
     role: 'seeker',
     avatar: 'RS',
-    avatarBg: '#0f2e59',
+    avatarBg: 'var(--yjk-primary)',
     headline: 'Senior Full Stack Developer | React & Node.js',
     location: 'Bangalore, India'
   },
@@ -22,7 +22,7 @@ const DEMO_ACCOUNTS = {
     email: 'recruiter@yjkportal.com',
     role: 'recruiter',
     avatar: 'SK',
-    avatarBg: '#0f2e59',
+    avatarBg: 'var(--yjk-primary)',
     companyId: 'comp-1',
     companyName: 'TechNovus Solutions',
     designation: 'Head of Global Talent Acquisition',
@@ -34,7 +34,7 @@ const DEMO_ACCOUNTS = {
     email: 'admin@yjkportal.com',
     role: 'admin',
     avatar: 'PN',
-    avatarBg: '#0d9488',
+    avatarBg: 'var(--yjk-secondary)',
     designation: 'Portal Super Administrator',
     location: 'Mumbai, India'
   }

@@ -148,7 +148,7 @@ export const Navbar = () => {
                         style={{
                           width: '28px',
                           height: '28px',
-                          backgroundColor: user.avatarBg || '#0f2e59',
+                          backgroundColor: user.avatarBg || 'var(--yjk-primary)',
                           fontSize: '0.8rem'
                         }}
                       >

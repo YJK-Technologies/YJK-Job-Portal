@@ -33,7 +33,7 @@ export const JobCard = ({ job, onSaveToggle }) => {
               style={{
                 width: '48px',
                 height: '48px',
-                backgroundColor: job.companyLogoBg || '#0f2e59',
+                backgroundColor: job.companyLogoBg || 'var(--yjk-primary)',
                 fontSize: '1.1rem'
               }}
             >

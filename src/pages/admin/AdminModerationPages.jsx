@@ -341,7 +341,7 @@ export const CompanyVerificationPage = () => {
                     <div className="d-flex align-items-center gap-2">
                       <span
                         className="rounded text-white d-flex align-items-center justify-content-center fw-bold"
-                        style={{ width: '32px', height: '32px', backgroundColor: comp.logoBg || '#0f2e59', fontSize: '0.8rem' }}
+                        style={{ width: '32px', height: '32px', backgroundColor: comp.logoBg || 'var(--yjk-primary)', fontSize: '0.8rem' }}
                       >
                         {comp.logo}
                       </span>

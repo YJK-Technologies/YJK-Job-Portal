@@ -201,7 +201,7 @@ export const JobProvider = ({ children }) => {
       isFresher: jobData.minExperience === 0,
       isReported: false,
       companyLogo: (jobData.companyName || 'CO').substring(0, 2).toUpperCase(),
-      companyLogoBg: '#0f2e59',
+      companyLogoBg: 'var(--yjk-primary)',
       ...jobData
     };
 

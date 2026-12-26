@@ -94,7 +94,7 @@ export const AdminProfilePage = () => {
         <div className="d-flex align-items-center gap-3 mb-4">
           <div
             className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold"
-            style={{ width: '64px', height: '64px', backgroundColor: '#0d9488', fontSize: '1.5rem' }}
+            style={{ width: '64px', height: '64px', backgroundColor: 'var(--yjk-secondary)', fontSize: '1.5rem' }}
           >
             {user?.avatar || 'PN'}
           </div>

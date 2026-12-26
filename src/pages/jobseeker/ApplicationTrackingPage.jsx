@@ -89,7 +89,7 @@ export const ApplicationTrackingPage = () => {
                 <div className="d-flex gap-3 align-items-center">
                   <div
                     className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold"
-                    style={{ width: '48px', height: '48px', backgroundColor: currentApp.companyLogoBg || '#0f2e59', fontSize: '1.1rem' }}
+                    style={{ width: '48px', height: '48px', backgroundColor: currentApp.companyLogoBg || 'var(--yjk-primary)', fontSize: '1.1rem' }}
                   >
                     {currentApp.companyLogo || 'CO'}
                   </div>

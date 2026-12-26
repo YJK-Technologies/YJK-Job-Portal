@@ -101,7 +101,7 @@ const {
       .input('lockout_until', sql.VarChar, '')
       .input('last_login_date', sql.VarChar, '')
       .input('avatar_initials', sql.VarChar, initials.toUpperCase())
-      .input('avatar_bg_color', sql.VarChar, '#2563eb')
+      .input('avatar_bg_color', sql.VarChar, '#15803d')
       .input('avatar_file_url', sql.VarChar, '')
       .input('first_name', sql.VarChar, firstName)
       .input('last_name', sql.VarChar, lastName)
