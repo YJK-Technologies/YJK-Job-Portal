@@ -17,7 +17,7 @@ export const Footer = () => {
   };
 
   return (
-    <footer className="border-top pt-5 pb-4 mt-auto" style={{ backgroundColor: '#ffffff', color: '#475569' }}>
+    <footer className="border-top pt-5 pb-4 mt-auto" style={{ backgroundColor: 'var(--yjk-bg-white)', color: 'var(--yjk-text-body-muted)' }}>
       <div className="container">
         <div className="row g-4 mb-5">
           {/* Brand & Info */}

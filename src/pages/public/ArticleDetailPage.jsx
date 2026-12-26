@@ -56,7 +56,7 @@ export const ArticleDetailPage = () => {
               <div className="d-flex align-items-center gap-3 p-3 bg-light rounded-3 border mb-4">
                 <div
                   className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold"
-                  style={{ width: '44px', height: '44px', backgroundColor: '#0f2e59' }}
+                  style={{ width: '44px', height: '44px', backgroundColor: 'var(--yjk-primary)' }}
                 >
                   <i className="bi bi-person-fill fs-5"></i>
                 </div>

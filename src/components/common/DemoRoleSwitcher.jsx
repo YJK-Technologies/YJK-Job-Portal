@@ -43,7 +43,7 @@ export const DemoRoleSwitcher = () => {
   return (
     <div
       className="py-1 px-3 border-bottom d-flex align-items-center justify-content-between flex-wrap gap-2 text-white"
-      style={{ backgroundColor: '#091e3a', fontSize: '0.8rem', zIndex: 1030 }}
+      style={{ backgroundColor: 'var(--yjk-primary-dark)', fontSize: '0.8rem', zIndex: 1030 }}
     >
       <div className="d-flex align-items-center gap-2">
         <span className="badge bg-warning text-dark fw-bold text-uppercase px-2 py-1">

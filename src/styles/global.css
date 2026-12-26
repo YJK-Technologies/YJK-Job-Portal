@@ -34,11 +34,37 @@ a:hover {
   color: var(--yjk-secondary);
 }
 
+/* Bootstrap Primary Button Sync */
+.btn-primary {
+  --bs-btn-color: var(--yjk-text-inverse);
+  --bs-btn-bg: var(--yjk-primary);
+  --bs-btn-border-color: var(--yjk-primary);
+  --bs-btn-hover-color: var(--yjk-text-inverse);
+  --bs-btn-hover-bg: var(--yjk-primary-hover);
+  --bs-btn-hover-border-color: var(--yjk-primary-hover);
+  --bs-btn-active-color: var(--yjk-text-inverse);
+  --bs-btn-active-bg: var(--yjk-primary-hover);
+  --bs-btn-active-border-color: var(--yjk-primary-hover);
+  --bs-btn-disabled-bg: var(--yjk-primary);
+  --bs-btn-disabled-border-color: var(--yjk-primary);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--yjk-primary);
+  --bs-btn-border-color: var(--yjk-primary);
+  --bs-btn-hover-color: var(--yjk-text-inverse);
+  --bs-btn-hover-bg: var(--yjk-primary);
+  --bs-btn-hover-border-color: var(--yjk-primary);
+  --bs-btn-active-color: var(--yjk-text-inverse);
+  --bs-btn-active-bg: var(--yjk-primary-hover);
+  --bs-btn-active-border-color: var(--yjk-primary-hover);
+}
+
 /* Primary and Secondary Theme Overrides */
 .btn-yjk-primary {
   background-color: var(--yjk-primary);
   border-color: var(--yjk-primary);
-  color: #ffffff;
+  color: var(--yjk-text-inverse);
   font-weight: 600;
   padding: 0.55rem 1.25rem;
   border-radius: var(--yjk-radius-md);
@@ -52,14 +78,14 @@ a:hover {
 .btn-yjk-primary:hover, .btn-yjk-primary:focus {
   background-color: var(--yjk-primary-hover);
   border-color: var(--yjk-primary-hover);
-  color: #ffffff;
-  box-shadow: 0 4px 12px rgba(15, 46, 89, 0.25);
+  color: var(--yjk-text-inverse);
+  box-shadow: 0 4px 12px rgba(var(--yjk-primary-rgb), 0.25);
 }
 
 .btn-yjk-secondary {
   background-color: var(--yjk-secondary);
   border-color: var(--yjk-secondary);
-  color: #ffffff;
+  color: var(--yjk-text-inverse);
   font-weight: 600;
   padding: 0.55rem 1.25rem;
   border-radius: var(--yjk-radius-md);
@@ -73,8 +99,8 @@ a:hover {
 .btn-yjk-secondary:hover, .btn-yjk-secondary:focus {
   background-color: var(--yjk-secondary-hover);
   border-color: var(--yjk-secondary-hover);
-  color: #ffffff;
-  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+  color: var(--yjk-text-inverse);
+  box-shadow: 0 4px 12px rgba(var(--yjk-secondary-rgb), 0.25);
 }
 
 .btn-yjk-outline-primary {
@@ -108,9 +134,9 @@ a:hover {
 }
 
 .btn-yjk-outline-secondary:hover {
-  background-color: #f1f5f9;
+  background-color: var(--yjk-bg-hover);
   color: var(--yjk-text-primary);
-  border-color: #cbd5e1;
+  border-color: var(--yjk-border-strong);
 }
 
 /* Card Styling */
@@ -125,7 +151,7 @@ a:hover {
 .yjk-card-hover:hover {
   transform: translateY(-2px);
   box-shadow: var(--yjk-shadow-md);
-  border-color: #cbd5e1;
+  border-color: var(--yjk-border-strong);
 }
 
 /* Status Badges */
@@ -195,19 +221,19 @@ a:hover {
 
 .form-control:focus, .form-select:focus {
   border-color: var(--yjk-primary);
-  box-shadow: 0 0 0 3px rgba(15, 46, 89, 0.12);
+  box-shadow: 0 0 0 3px rgba(var(--yjk-primary-rgb), 0.14);
 }
 
 .form-label {
   font-weight: 600;
   font-size: 0.85rem;
-  color: #334155;
+  color: var(--yjk-text-label);
   margin-bottom: 0.35rem;
 }
 
 /* Responsive Table */
 .yjk-table-container {
-  background: #ffffff;
+  background: var(--yjk-bg-white);
   border: 1px solid var(--yjk-border);
   border-radius: var(--yjk-radius-lg);
   overflow: hidden;
@@ -220,8 +246,8 @@ a:hover {
 }
 
 .table.yjk-table thead th {
-  background-color: #f8fafc;
-  color: #475569;
+  background-color: var(--yjk-bg-subtle);
+  color: var(--yjk-text-body-muted);
   font-weight: 600;
   font-size: 0.8rem;
   text-transform: uppercase;
@@ -233,11 +259,11 @@ a:hover {
 .table.yjk-table tbody td {
   padding: 0.95rem 1rem;
   vertical-align: middle;
-  border-bottom: 1px solid #f1f5f9;
+  border-bottom: 1px solid var(--yjk-bg-hover);
 }
 
 .table.yjk-table tbody tr:hover {
-  background-color: #f8fafc;
+  background-color: var(--yjk-bg-subtle);
 }
 
 /* Layout Utilities */
@@ -258,7 +284,7 @@ a:hover {
 }
 
 .border-primary-subtle-custom {
-  border-color: #bfdbfe !important;
+  border-color: var(--yjk-primary-border-subtle) !important;
 }
 
 /* Custom Scrollbar */
@@ -267,12 +293,12 @@ a:hover {
   height: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1f5f9;
+  background: var(--yjk-bg-hover);
 }
 ::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
+  background: var(--yjk-border-strong);
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+  background: var(--yjk-text-muted);
 }

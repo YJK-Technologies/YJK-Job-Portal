@@ -71,7 +71,7 @@ export const CandidateProfilePage = () => {
           <div className="d-flex gap-4 align-items-start">
             <div
               className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold flex-shrink-0 shadow-sm"
-              style={{ width: '72px', height: '72px', backgroundColor: candidate.avatarBg || '#0f2e59', fontSize: '1.8rem' }}
+              style={{ width: '72px', height: '72px', backgroundColor: candidate.avatarBg || 'var(--yjk-primary)', fontSize: '1.8rem' }}
             >
               {candidate.avatar || 'CD'}
             </div>

@@ -143,7 +143,7 @@ export const SeekerDashboardPage = () => {
                           <div className="d-flex align-items-center gap-2">
                             <span
                               className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold"
-                              style={{ width: '26px', height: '26px', backgroundColor: app.companyLogoBg || '#0f2e59', fontSize: '0.7rem' }}
+                              style={{ width: '26px', height: '26px', backgroundColor: app.companyLogoBg || 'var(--yjk-primary)', fontSize: '0.7rem' }}
                             >
                               {app.companyLogo || 'CO'}
                             </span>

@@ -76,7 +76,7 @@ export const AppliedJobsPage = () => {
                       <div className="d-flex align-items-center gap-2">
                         <span
                           className="rounded-circle text-white d-flex align-items-center justify-content-center fw-bold"
-                          style={{ width: '28px', height: '28px', backgroundColor: app.companyLogoBg || '#0f2e59', fontSize: '0.75rem' }}
+                          style={{ width: '28px', height: '28px', backgroundColor: app.companyLogoBg || 'var(--yjk-primary)', fontSize: '0.75rem' }}
                         >
                           {app.companyLogo || 'CO'}
                         </span>

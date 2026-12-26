@@ -256,7 +256,7 @@ export const HomePage = () => {
                   <div className="d-flex align-items-center gap-3 mb-3">
                     <div
                       className="rounded-3 text-white d-flex align-items-center justify-content-center fw-bold"
-                      style={{ width: '48px', height: '48px', backgroundColor: company.logoBg || '#0f2e59' }}
+                      style={{ width: '48px', height: '48px', backgroundColor: company.logoBg || 'var(--yjk-primary)' }}
                     >
                       {company.logo}
                     </div>
@@ -351,7 +351,7 @@ export const HomePage = () => {
             <div className="col-md-6">
               <div
                 className="p-4 p-lg-5 rounded-3 text-white h-100 d-flex flex-column justify-content-between"
-                style={{ background: 'linear-gradient(135deg, #0f2e59 0%, #1e3a8a 100%)' }}
+                style={{ background: 'linear-gradient(135deg, var(--yjk-primary) 0%, var(--yjk-primary-gradient-end) 100%)' }}
               >
                 <div>
                   <span className="badge bg-white text-dark small fw-bold mb-3">For Job Seekers</span>
@@ -371,7 +371,7 @@ export const HomePage = () => {
             <div className="col-md-6">
               <div
                 className="p-4 p-lg-5 rounded-3 text-white h-100 d-flex flex-column justify-content-between"
-                style={{ background: 'linear-gradient(135deg, #0d9488 0%, #0f766e 100%)' }}
+                style={{ background: 'linear-gradient(135deg, var(--yjk-secondary) 0%, var(--yjk-secondary-gradient-end) 100%)' }}
               >
                 <div>
                   <span className="badge bg-white text-dark small fw-bold mb-3">For Employers</span>
